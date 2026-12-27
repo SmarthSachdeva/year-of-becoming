@@ -1,0 +1,8 @@
+# Exclude local-only companion server and docs from static Vercel deployment
+server.py
+backup/
+__pycache__/
+*.py[cod]
+README.md
+.git
+.gitignore
