@@ -313,7 +313,7 @@ function vMe() {
     </div>`);
 
   const serverBacked = typeof localSync !== 'undefined' && localSync.connected;
-  const data = card('c6', 'grid', 'Single-device Backup & Safety', `<p class="mute" style="margin-top:0">${serverBacked ? `Auto-backing up to <code>${esc(localSync.backupFile)}</code> on every edit${localSync.lastBackupAt ? ` (saved ${localSync.lastBackupAt})` : ''}.` : `Stored locally in this browser (<code>${KEY}</code>). Nothing leaves your device.`}${S.lastBackup ? ` Last backup: <b>${nice(S.lastBackup)}</b>.` : ''}${autoSaveHandle ? ` Auto-saving to <code>${esc(autoSaveName)}</code>.` : ''}</p>
+  const data = card('c6', 'grid', 'Single-device Backup & Safety', `<p class="mute" style="margin-top:0">${serverBacked ? `Auto-backing up to <code>${esc(localSync.backupFile)}</code> on every edit${localSync.lastBackupAt ? ` (saved ${localSync.lastBackupAt})` : ''}.` : `Stored locally in this browser. Nothing leaves your device.`}${S.lastBackup ? ` Last backup: <b>${nice(S.lastBackup)}</b>.` : ''}${autoSaveHandle ? ` Auto-saving to <code>${esc(autoSaveName)}</code>.` : ''}</p>
     <div class="row wrap">
       <button class="btn pri sm" data-a="export">${ic('download')} Save backup</button>
       <label class="btn sm">${ic('upload')} Load backup<input type="file" accept=".json,application/json" data-ch="import" hidden></label>
